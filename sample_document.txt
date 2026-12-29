@@ -1,0 +1,11 @@
+Northwind Traders — Customer Support Policy (fictional sample document)
+
+Refund policy. Customers may request a full refund within 30 days of purchase. Refunds are credited to the original payment method within 5 to 7 business days after the returned item is received and inspected.
+
+Shipping. Standard shipping is free on orders above 999 rupees and takes 3 to 5 business days. Express shipping costs 149 rupees and delivers within 2 business days in metro cities.
+
+Warranty. Every electronic product includes a 1 year warranty covering manufacturing defects. Accidental damage and water damage are not covered under the standard warranty.
+
+Support hours. Customer support is available Monday to Saturday, 9 AM to 7 PM IST, on phone and email. The support email is support@example.com and the phone number is 1800-000-000.
+
+Returns. To return an item, customers must raise a return request from their account page and keep the original invoice. Pickup is arranged within 48 hours of the return request being approved.

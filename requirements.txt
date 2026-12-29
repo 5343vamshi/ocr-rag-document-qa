@@ -1,0 +1,4 @@
+# Core demo: Python 3.10+ standard library only — nothing to install.
+# Optional, only for OCR of image documents (also needs the tesseract-ocr binary):
+# pytesseract
+# Pillow
